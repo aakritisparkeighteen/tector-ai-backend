@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment — .env.example and .env.test (no real secrets) stay tracked
+.env
+.env.local
+.env.development
+.env.production
+
+# Tests
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+.claude/

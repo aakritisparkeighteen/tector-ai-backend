@@ -14,6 +14,7 @@ export class CreateUsersTable1710000000000 implements MigrationInterface {
         "role" "users_role_enum" NOT NULL DEFAULT 'user',
         "created_at" TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT now(),
         "updated_at" TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT now(),
+        "deleted_at" TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT now(),
         CONSTRAINT "PK_users_id" PRIMARY KEY ("id"),
         CONSTRAINT "UQ_users_email" UNIQUE ("email")
       )
